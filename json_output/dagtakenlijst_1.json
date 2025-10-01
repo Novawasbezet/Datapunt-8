@@ -1,0 +1,86 @@
+{
+    "personeelsgegevens": {
+        "naam": "Piet de Jong",
+        "werktijd": 240,
+        "beroepstype": "Mechanisch Monteur",
+        "bevoegdheid": "Senior",
+        "specialismen": [
+            "Mega Spin",
+            "River Rapids",
+            "Twister"
+        ],
+        "pauze_opsplitsen": false,
+        "leeftijd": 45,
+        "max_fysieke_belasting": 30
+    },
+    "weergegevens": {},
+    "dagtaken": [
+        {
+            "id": 3,
+            "omschrijving": "Mechanisch onderhoud aan scharnieren",
+            "duur": 45,
+            "attractie": "Twister",
+            "prioriteit": "hoog",
+            "fysieke_belasting": 25,
+            "beroepstype": "Mechanisch Monteur",
+            "bevoegdheid": "Senior",
+            "is_buitenwerk": 0
+        },
+        {
+            "id": 5,
+            "omschrijving": "Reparatie aan karretjes",
+            "duur": 120,
+            "attractie": "Galactic Journey",
+            "prioriteit": "hoog",
+            "fysieke_belasting": 20,
+            "beroepstype": "Mechanisch Monteur",
+            "bevoegdheid": "Senior",
+            "is_buitenwerk": 1
+        },
+        {
+            "id": 15,
+            "omschrijving": "Reparatie van waterkanonnen",
+            "duur": 60,
+            "attractie": "Mega Spin",
+            "prioriteit": "laag",
+            "fysieke_belasting": 15,
+            "beroepstype": "Mechanisch Monteur",
+            "bevoegdheid": "Senior",
+            "is_buitenwerk": 1
+        },
+        {
+            "id": 38,
+            "omschrijving": "Herstel van dakconstructie",
+            "duur": 30,
+            "attractie": null,
+            "prioriteit": "hoog",
+            "fysieke_belasting": 25,
+            "beroepstype": "Mechanisch Monteur",
+            "bevoegdheid": "Senior",
+            "is_buitenwerk": 0
+        },
+        {
+            "id": 62,
+            "omschrijving": "Controle van dakconstructies",
+            "duur": 40,
+            "attractie": null,
+            "prioriteit": "hoog",
+            "fysieke_belasting": 25,
+            "beroepstype": "Mechanisch Monteur",
+            "bevoegdheid": "Senior",
+            "is_buitenwerk": 0
+        },
+        {
+            "id": 85,
+            "omschrijving": "Kalibratie van draaiassen",
+            "duur": 30,
+            "attractie": "Mega Spin",
+            "prioriteit": "laag",
+            "fysieke_belasting": 8,
+            "beroepstype": "Mechanisch Monteur",
+            "bevoegdheid": "Senior",
+            "is_buitenwerk": 1
+        }
+    ],
+    "totale_duur": 325
+}

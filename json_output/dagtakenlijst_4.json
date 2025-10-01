@@ -1,0 +1,15 @@
+{
+    "personeelsgegevens": {
+        "naam": "Angela Bakker",
+        "werktijd": 360,
+        "beroepstype": "Onderhoudsmonteur",
+        "bevoegdheid": "Stagiair",
+        "specialismen": [],
+        "pauze_opsplitsen": true,
+        "leeftijd": 32,
+        "max_fysieke_belasting": 0
+    },
+    "weergegevens": {},
+    "dagtaken": [],
+    "totale_duur": 120
+}
